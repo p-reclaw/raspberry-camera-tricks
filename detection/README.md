@@ -34,7 +34,7 @@ Musimy uruchomic skrypty:
 - `watch_detected_plate.py` - na raspberry
   - odczytuje stan pliku `/tmp/deteted_plate`
   - moze zawierac dowolna inna implementacje
-  - jest stworzony by w nim znalazla sie obsluga komunikacji z urzadzeniem docelowym
+  - <span style="color:red"><strong>jest stworzony by w nim znalazla sie obsluga komunikacji z urzadzeniem docelowym</strong></span>
 - (opcjonalnie) `receive-gst.py` - na dowolnym hoscie
   - odczytuje obraz wyslany przez `stream_classify-new.py`
   - wyswietla obraz na ekranie
